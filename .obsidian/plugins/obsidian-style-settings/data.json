@@ -1,0 +1,14 @@
+{
+  "encore-settings@@theme-dark": "encore-theme-dark",
+  "encore-settings@@encore-translucency": true,
+  "encore-settings@@encore-translucency-strength": 0.6,
+  "obsidian-transparent@@preset-mode": "preset-default",
+  "obsidian-transparent@@bg-type": "bg-auto",
+  "obsidian-transparent@@gradient-angle": 270,
+  "obsidian-transparent@@background-blur": 11,
+  "obsidian-transparent@@ui-blur": 45,
+  "entry-point@@color-scheme-selector": "color-scheme-alchemy",
+  "entry-point@@smooth-mode": false,
+  "entry-point@@minimal-mode": true,
+  "entry-point@@minimal-sidebar": "sidebar-hide"
+}

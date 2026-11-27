@@ -1,0 +1,7 @@
+{
+  "spellcheck": false,
+  "userIgnoreFilters": [
+    "copilot/",
+    ".copilot/"
+  ]
+}
