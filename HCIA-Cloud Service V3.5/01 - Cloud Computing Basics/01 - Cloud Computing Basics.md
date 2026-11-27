@@ -2,9 +2,17 @@
 tags:
   - HCIA-Cloud
   - cloud-basics
+tipo: modulo
+modulo: "01"
+estado: en-curso
+aliases:
+  - Cloud Computing Basics
+  - Fundamentos de cloud
 ---
 
 # Cloud Computing Basics
+
+Volver a [[00 - Índice]].
 
 ## 1. Primero: ¿qué es "computación distribuida"?
 
@@ -111,3 +119,7 @@ Se encarga de lo **comercial y económico**:
 Debe cumplir requisitos en **4 niveles**: seguridad de **sistema**, de **plataforma**, de **O&M** y de **red** → para proteger los datos y la propiedad del usuario **y** del proveedor del servicio.
 
 ![[01-02 - Cloud service layers (IaaS PaaS SaaS).png]]
+
+---
+
+Anterior: — · Siguiente: [[02 - Computing Cloud Services]]

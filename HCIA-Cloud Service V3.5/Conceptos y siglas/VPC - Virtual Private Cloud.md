@@ -3,9 +3,18 @@ tags:
   - HCIA-Cloud
   - conceptos
   - network
+tipo: concepto
+modulo: ""
+estado: en-curso
+aliases:
+  - VPC
+  - Virtual Private Cloud
+  - Red privada virtual
 ---
 
 # VPC — Virtual Private Cloud
+
+Volver a [[00 - Conceptos y siglas]].
 
 ## Qué es
 
@@ -34,5 +43,3 @@ Dentro de una VPC puedes:
 | **Subnet** | Rango de IP dentro de la VPC | — |
 | **Security Group** | A nivel de **instancia** | **Stateful** (recuerda conexiones) |
 | **Network ACL** | A nivel de **subred** | **Stateless** |
-
-Volver a [[00 - Conceptos y siglas]].

@@ -2,39 +2,52 @@
 tags:
   - HCIA-Cloud
   - conceptos
+tipo: indice
+modulo: ""
+estado: en-curso
+aliases:
+  - Glosario
+  - Siglas
 ---
 
 # Conceptos y siglas
 
+Volver a [[00 - Índice]].
+
 Notas cortas de **conceptos sueltos y acrónimos** que aparecen en el curso, fuera del orden de los módulos.
 
-Formato de nombre: `SIGLA - Nombre completo.md`
+Formato de nombre: `SIGLA - Nombre completo.md`. Plantilla: [[Plantilla - Concepto]].
 
 ## Glosario
 
-| Sigla | Nota |
-|---|---|
-| **EIP** | [[EIP - Elastic IP Address]] — IP pública elástica, bind/unbind, facturación |
-| **VPC** | [[VPC - Virtual Private Cloud]] — red virtual aislada |
-| **Subnet** | [[Subnet - Subred]] — bloque CIDR dentro de la VPC |
-| **NIC** | [[NIC - Network Interface]] — tarjeta de red virtual |
-| **Security Group** | [[Security Group - Grupo de seguridad]] — firewall por instancia |
-| **Source/Dest. Check** | [[Source-Destination Check]] — solo procesa tráfico propio |
-| **ECS** | [[02.1 - Elastic Cloud Server (ECS)]] — servidor virtual (nota del módulo) |
-| **EVS** | Elastic Volume Service — discos de bloque del ECS |
-| **AZ** | Availability Zone — datacenter aislado dentro de una región |
-| **IMS** | Image Management Service — imágenes de servidor |
-| **CBR** | Cloud Backup and Recovery — backup y snapshots |
-| **VBS** | Volume Backup Service — backup de volúmenes |
-| **ELB** | Elastic Load Balance — balanceador de carga |
-| **NAT** | NAT Gateway — salida a Internet 1:N |
-| **IAM** | Identity and Access Management — usuarios y permisos |
-| **CTS** | Cloud Trace Service — auditoría de operaciones |
-| **CES / Cloud Eye** | Cloud Eye Service — monitorización |
-| **BMS** | Bare Metal Server — servidor físico |
-| **DeH** | Dedicated Host — host físico exclusivo |
-| **CCE** | Cloud Container Engine — Kubernetes gestionado |
-| **CPH** | Cloud Phone — móvil Android en la nube |
-| **OBS** | Object Storage Service — almacenamiento de objetos |
+| Sigla | Nota | Qué es | Estado |
+|---|---|---|---|
+| **AZ** | [[AZ - Availability Zone]] | Datacenter aislado dentro de una región | pendiente |
+| **BMS** | [[BMS - Bare Metal Server]] | Servidor físico dedicado | pendiente |
+| **CBR** | [[CBR - Cloud Backup and Recovery]] | Backup unificado (EVS, ECS, snapshots) | pendiente |
+| **CCE** | [[CCE - Cloud Container Engine]] | Kubernetes gestionado | pendiente |
+| **CES** | [[CES - Cloud Eye Service]] | Monitorización (Cloud Eye) | pendiente |
+| **CPH** | [[CPH - Cloud Phone]] | Móvil Android en la nube | pendiente |
+| **CTS** | [[CTS - Cloud Trace Service]] | Auditoría de operaciones | pendiente |
+| **DeH** | [[DeH - Dedicated Host]] | Host físico exclusivo | pendiente |
+| **EIP** | [[EIP - Elastic IP Address]] | IP pública elástica, bind/unbind | en-curso |
+| **ELB** | [[ELB - Elastic Load Balance]] | Balanceador de carga | pendiente |
+| **EVS** | [[EVS - Elastic Volume Service]] | Discos de bloque del ECS | pendiente |
+| **IAM** | [[IAM - Identity and Access Management]] | Usuarios y permisos | pendiente |
+| **IMS** | [[IMS - Image Management Service]] | Imágenes de servidor | pendiente |
+| **NAT** | [[NAT - NAT Gateway]] | Salida a Internet 1:N | pendiente |
+| **NIC** | [[NIC - Network Interface]] | Tarjeta de red virtual | en-curso |
+| **OBS** | [[OBS - Object Storage Service]] | Almacenamiento de objetos | pendiente |
+| **Security Group** | [[Security Group - Grupo de seguridad]] | Firewall por instancia | en-curso |
+| **Source/Dest. Check** | [[Source-Destination Check]] | Solo procesa tráfico propio | en-curso |
+| **Subnet** | [[Subnet - Subred]] | Bloque CIDR dentro de la VPC | en-curso |
+| **VBS** | [[VBS - Volume Backup Service]] | Backup de volúmenes | pendiente |
+| **VPC** | [[VPC - Virtual Private Cloud]] | Red virtual aislada | en-curso |
 
-> Las filas sin enlace todavía no tienen nota propia: se crean cuando aparezcan en una captura.
+## Servicios con nota de módulo
+
+| Sigla | Nota | Qué es |
+|---|---|---|
+| **ECS** | [[02.1 - Elastic Cloud Server (ECS)]] | Servidor virtual (nota del módulo 02) |
+
+> Las notas marcadas **pendiente** son stubs: definición corta y enlace. Se completan cuando aparezcan en una captura o en una duda.

@@ -2,9 +2,17 @@
 tags:
   - HCIA-Cloud
   - compute
+tipo: modulo
+modulo: "02"
+estado: en-curso
+aliases:
+  - Computing Cloud Services
+  - Servicios de cómputo
 ---
 
 # 02 — Computing Cloud Services
+
+Volver a [[00 - Índice]].
 
 ## Definiciones base
 
@@ -20,13 +28,13 @@ tags:
 - **ECS — Elastic Cloud Server**
   Servidor **virtual** (máquina virtual) sobre el que instalas tu sistema operativo. Es el servicio base de cómputo en Huawei Cloud. ⚡ Elástico: puedes cambiar CPU/RAM y escalar. → Nota detallada: [[02.1 - Elastic Cloud Server (ECS)]]
 
-- **BMS — Bare Metal Server**
+- **[[BMS - Bare Metal Server|BMS]] — Bare Metal Server**
   Servidor **físico dedicado**, sin hipervisor. Da el **rendimiento máximo y predecible** (sin virtualización). Para cargas muy exigentes: bases de datos grandes, HPC, SAP.
 
-- **DeH — Dedicated Host**
+- **[[DeH - Dedicated Host|DeH]] — Dedicated Host**
   **Host físico entero y exclusivo** para ti, pero gestionado desde la nube. Aísla tus servidores de los de otros clientes. Útil por **compliance** o licencias.
 
-- **CPH — Cloud Phone**
+- **[[CPH - Cloud Phone|CPH]] — Cloud Phone**
   **Teléfonos móviles Android en la nube**. Sirve para probar apps en muchos modelos, o para juegos/apps que corren en remoto.
 
 ### Gestión y escalado
@@ -34,12 +42,12 @@ tags:
 - **AS — Auto Scaling**
   **Escalado automático**: añade o quita instancias (ECS) según la demanda, siguiendo políticas (ej. si CPU > 70 % → añade una máquina).
 
-- **IMS — Image Management Service**
+- **[[IMS - Image Management Service|IMS]] — Image Management Service**
   **Imágenes**: plantillas de servidor (SO + software ya configurado) para crear ECS rápidamente y de forma idéntica. También se usan para backup/migración.
 
 ### Contenedores y serverless
 
-- **CCE — Cloud Container Engine**
+- **[[CCE - Cloud Container Engine|CCE]] — Cloud Container Engine**
   **Kubernetes gestionado**. Orquesta **contenedores**: empaqueta tu app y la ejecuta de forma aislada y escalable.
 
 - **FunctionGraph**
@@ -76,3 +84,7 @@ tags:
 | Teléfono en la nube | **CPH** | — | — (prácticamente solo Huawei) |
 
 > Para el examen: memoriza los **nombres Huawei**. vCPU, imagen, volumen, escalado, hipervisor… son términos universales.
+
+---
+
+Anterior: [[01 - Cloud Computing Basics]] · Siguiente: [[02.1 - Elastic Cloud Server (ECS)]]

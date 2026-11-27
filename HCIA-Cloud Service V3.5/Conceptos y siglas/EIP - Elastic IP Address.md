@@ -1,13 +1,22 @@
 ---
 tags:
   - HCIA-Cloud
-  - compute
+  - conceptos
   - network
+tipo: concepto
+modulo: ""
+estado: en-curso
+aliases:
+  - EIP
+  - Elastic IP
+  - IP elástica
 ---
 
-# 02.2 — EIP (Elastic IP Address)
+# EIP — Elastic IP Address
 
-Volver a [[02.1 - Elastic Cloud Server (ECS)]].
+Volver a [[00 - Conceptos y siglas]].
+
+Aparece en [[02.1 - Elastic Cloud Server (ECS)]].
 
 ## Qué es
 

@@ -4,9 +4,18 @@ tags:
   - conceptos
   - network
   - security
+tipo: concepto
+modulo: ""
+estado: en-curso
+aliases:
+  - Security Group
+  - SG
+  - Grupo de seguridad
 ---
 
 # Security Group — Grupo de seguridad
+
+Volver a [[00 - Conceptos y siglas]].
 
 ## Qué es
 
@@ -38,5 +47,3 @@ Un **firewall lógico** que controla el tráfico de **entrada (inbound)** y **sa
 | Nivel | Instancia | Subred |
 | Estado | **Stateful** | Stateless |
 | Reglas | Solo *allow* | *Allow* y *deny* |
-
-Volver a [[00 - Conceptos y siglas]].

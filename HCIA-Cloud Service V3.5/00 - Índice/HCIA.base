@@ -1,0 +1,66 @@
+filters:
+  and:
+    - 'file.ext == "md"'
+    - 'file.hasTag("HCIA-Cloud")'
+    - 'file.folder != "HCIA-Cloud Service V3.5/Plantillas"'
+
+properties:
+  estado:
+    displayName: Estado
+  tipo:
+    displayName: Tipo
+  modulo:
+    displayName: Módulo
+
+views:
+  - type: table
+    name: Módulos
+    filters:
+      or:
+        - 'tipo == "modulo"'
+        - 'tipo == "detalle"'
+    order:
+      - modulo
+      - file.name
+      - tipo
+      - estado
+    sort:
+      - property: modulo
+        direction: ASC
+
+  - type: table
+    name: Pendientes
+    filters:
+      and:
+        - 'estado != "repasado"'
+        - 'tipo != "indice"'
+    order:
+      - modulo
+      - file.name
+      - tipo
+      - estado
+    sort:
+      - property: modulo
+        direction: ASC
+
+  - type: table
+    name: Glosario
+    filters:
+      and:
+        - 'tipo == "concepto"'
+    order:
+      - file.name
+      - estado
+    sort:
+      - property: file.name
+        direction: ASC
+
+  - type: table
+    name: Progreso
+    order:
+      - estado
+      - tipo
+      - file.name
+    groupBy:
+      property: estado
+      direction: ASC

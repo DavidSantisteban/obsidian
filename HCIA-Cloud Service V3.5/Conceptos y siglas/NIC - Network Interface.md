@@ -3,9 +3,17 @@ tags:
   - HCIA-Cloud
   - conceptos
   - network
+tipo: concepto
+modulo: ""
+estado: en-curso
+aliases:
+  - NIC
+  - Interfaz de red
 ---
 
 # NIC — Network Interface (tarjeta de red virtual)
+
+Volver a [[00 - Conceptos y siglas]].
 
 ## Qué es
 
@@ -21,5 +29,3 @@ Una **tarjeta de red virtual**. Se crea por separado y se **conecta (attach)** a
 ## En el asistente de creación
 
 `Add NIC` → añade una NIC extra en el momento de crear el ECS. *"NICs you can add: 1"* = cuántas más admite ese sabor.
-
-Volver a [[00 - Conceptos y siglas]].

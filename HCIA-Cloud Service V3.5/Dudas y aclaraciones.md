@@ -2,9 +2,17 @@
 tags:
   - HCIA-Cloud
   - dudas
+tipo: dudas
+modulo: ""
+estado: en-curso
+aliases:
+  - Dudas
+  - Aclaraciones
 ---
 
 # Dudas y aclaraciones
+
+Volver a [[00 - Índice]].
 
 Registro de conceptos que costaron más, con la explicación que los aclaró.
 
@@ -23,7 +31,7 @@ Registro de conceptos que costaron más, con la explicación que los aclaró.
 <!-- Formato de cada entrada:
 
 ## <Concepto>
-**Módulo:** [[nota del módulo]]
+**Módulo:** nota del módulo
 **Duda:** ...
 **Aclaración:** ...
 

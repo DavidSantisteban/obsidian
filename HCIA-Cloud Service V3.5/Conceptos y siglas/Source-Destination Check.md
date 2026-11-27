@@ -3,9 +3,17 @@ tags:
   - HCIA-Cloud
   - conceptos
   - network
+tipo: concepto
+modulo: ""
+estado: en-curso
+aliases:
+  - Source/Destination Check
+  - Comprobación origen-destino
 ---
 
 # Source/Destination Check (comprobación origen/destino)
+
+Volver a [[00 - Conceptos y siglas]].
 
 ## Qué es
 
@@ -27,5 +35,3 @@ Porque en esos casos el ECS **sí** debe reenviar paquetes que no son "suyos".
 ## Analogía
 
 Un portero que solo deja pasar cartas **con tu nombre**. Si quieres ser el **cartero del edificio** (SNAT) o atender el **teléfono compartido del piso** (VIP), tienes que decirle que deje pasar cartas ajenas → desactivarlo.
-
-Volver a [[00 - Conceptos y siglas]].

@@ -3,9 +3,17 @@ tags:
   - HCIA-Cloud
   - conceptos
   - network
+tipo: concepto
+modulo: ""
+estado: en-curso
+aliases:
+  - Subnet
+  - Subred
 ---
 
 # Subnet — Subred
+
+Volver a [[00 - Conceptos y siglas]].
 
 ## Qué es
 
@@ -34,5 +42,3 @@ Subnet B: 192.168.2.0/24    →  256 IPs  (AZ 2)
 \*Huawei reserva algunas IPs por subred (gateway, DHCP, etc.).
 
 > 💡 Regla: **más grande el número del prefijo → menos IPs**. `/24` = 256, `/25` = 128 (la mitad).
-
-Volver a [[00 - Conceptos y siglas]].
