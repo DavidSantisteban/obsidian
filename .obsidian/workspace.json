@@ -41,12 +41,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02 - Computing Cloud Services.md",
+                "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02 - Computing Cloud Services"
+              "title": "02.1 - Elastic Cloud Server (ECS)"
             }
           }
         ],
@@ -164,12 +164,89 @@
               "icon": "terminal:tab-bezel",
               "title": "OC | Directory listing"
             }
+          },
+          {
+            "id": "a02208660c2624e7",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Backlinks"
+            }
+          },
+          {
+            "id": "f17d842554989fdf",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Outgoing links"
+            }
+          },
+          {
+            "id": "37ef50f37b7c0313",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-tags",
+              "title": "Tags"
+            }
+          },
+          {
+            "id": "0a9c29bc930ca2d8",
+            "type": "leaf",
+            "state": {
+              "type": "all-properties",
+              "state": {
+                "sortOrder": "frequency",
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-archive",
+              "title": "All properties"
+            }
+          },
+          {
+            "id": "2ada1b583c116e76",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Outline"
+            }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 915.53125
+    "width": 629.33203125
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -180,15 +257,26 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "copilot:Open Copilot Chat": false,
       "obsidian-excalidraw-plugin:New drawing": false,
       "terminal:Open terminal": false
     }
   },
   "active": "4f791263ea23c643",
   "lastOpenFiles": [
+    "HCIA-Cloud Service V3.5/00 - Índice/00 - Temario.md",
+    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
+    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02 - Computing Cloud Services.md",
+    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas/ECS - Arquitectura.excalidraw.md",
+    "HCIA-Cloud Service V3.5/01 - Cloud Computing Basics/01 - Cloud Computing Basics.md",
+    "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Concepto.md",
+    "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Detalle.md",
+    "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Duda.md",
+    "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Módulo.md",
+    "HCIA-Cloud Service V3.5/Conceptos y siglas/00 - Conceptos y siglas.md",
+    "HCIA-Cloud Service V3.5/Conceptos y siglas/NAT - NAT Gateway.md",
     "HCIA-Cloud Service V3.5/00 - Índice/Mapa HCIA.canvas",
     "HCIA-Cloud Service V3.5/00 - Índice/HCIA.base",
+    "HCIA-Cloud Service V3.5/00 - Índice/00 - Índice.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CPH - Cloud Phone.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CCE - Cloud Container Engine.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/DeH - Dedicated Host.md",
@@ -197,20 +285,13 @@
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CES - Cloud Eye Service.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CTS - Cloud Trace Service.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/IAM - Identity and Access Management.md",
-    "HCIA-Cloud Service V3.5/Conceptos y siglas/NAT - NAT Gateway.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/ELB - Elastic Load Balance.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/VBS - Volume Backup Service.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CBR - Cloud Backup and Recovery.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/IMS - Image Management Service.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/AZ - Availability Zone.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/EVS - Elastic Volume Service.md",
-    "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Duda.md",
-    "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Concepto.md",
-    "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Módulo.md",
-    "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Detalle.md",
     "HCIA-Cloud Service V3.5/Plantillas",
-    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02 - Computing Cloud Services.md",
-    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
     "HCIA-Cloud Service V3.5/Capturas/02-07 - Configuring network for ECS.png",
     "HCIA-Cloud Service V3.5/Capturas/02-06 - ECS specifications naming.png",
     "HCIA-Cloud Service V3.5/Capturas/02-05 - ECS architecture.png",
@@ -220,11 +301,7 @@
     "HCIA-Cloud Service V3.5/Capturas/02-01 - Computing cloud service.png",
     "HCIA-Cloud Service V3.5/Capturas/01-02 - Cloud service layers (IaaS PaaS SaaS).png",
     "HCIA-Cloud Service V3.5/Capturas/01-01 - Programming mode (MapReduce).png",
-    "HCIA-Cloud Service V3.5/01 - Cloud Computing Basics/01 - Cloud Computing Basics.md",
-    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas/ECS - Arquitectura.excalidraw.md",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas",
-    "HCIA-Cloud Service V3.5/Conceptos y siglas/00 - Conceptos y siglas.md",
-    "HCIA-Cloud Service V3.5/Conceptos y siglas/Source-Destination Check.md",
     "copilot/copilot-conversations/attachments/copilot-image-c268e80fedc57a59b772fb95399448a58fc3ecfd9045ba8775422a4105d20f7e.png",
     "HCIA-Cloud Service V3.5/Conceptos y siglas",
     "HCIA-Cloud Service V3.5/01 - Cloud Computing Basics",

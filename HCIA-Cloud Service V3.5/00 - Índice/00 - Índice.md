@@ -20,19 +20,20 @@ Apuntes resumidos del curso. Punto de entrada único del vault: todo cuelga de a
 > **Conceptos y siglas sueltos** (EIP, VPC, AZ…) van a `Conceptos y siglas/` como `SIGLA - Nombre completo.md`.
 > **Capturas** en `Capturas/` como `<módulo>-<n> - <título>.png`.
 > **Plantillas** en `Plantillas/`: módulo, detalle, concepto y duda.
+> **Estructura oficial** en [[00 - Temario]]. No se crea nota por cada sección: solo cuando hay duda.
 > Propiedades comunes: `tipo`, `modulo`, `estado` (`pendiente`, `en-curso`, `repasado`), `aliases`.
 
 ## Módulos
+
+Solo se enlazan módulos con notas. La estructura oficial completa está en [[00 - Temario]].
 
 | # | Nota | Contenido | Estado |
 |---|---|---|---|
 | 01 | [[01 - Cloud Computing Basics]] | Computación distribuida, MapReduce, IaaS/PaaS/SaaS y capas | en-curso |
 | 02 | [[02 - Computing Cloud Services]] | Recursos de cómputo: ECS, BMS, DeH, CPH, AS, IMS, CCE, FunctionGraph | en-curso |
 | 02.1 | [[02.1 - Elastic Cloud Server (ECS)]] | Qué es un ECS, piezas, ventajas, especificaciones y red | en-curso |
-| 03 | *pendiente* | Almacenamiento | pendiente |
-| 04 | *pendiente* | Red | pendiente |
-| 05 | *pendiente* | Seguridad | pendiente |
-| 06 | *pendiente* | Bases de datos | pendiente |
+
+> Las secciones sin nota no se crean de antemano. Aparecen en el temario como referencia y se convierten en nota solo cuando hay una duda.
 
 ## Panel de repaso
 

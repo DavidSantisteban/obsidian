@@ -55,7 +55,7 @@
       "y": 200,
       "width": 420,
       "height": 380,
-      "label": "03–06 — Pendientes"
+      "label": "03–06 — Sin notas"
     },
     {
       "id": "872c775898daad31",
@@ -103,7 +103,7 @@
       "y": 260,
       "width": 360,
       "height": 60,
-      "text": "03 — Almacenamiento\n\nPendiente",
+      "text": "03 — Network\n\nSin notas",
       "color": "1"
     },
     {
@@ -113,7 +113,7 @@
       "y": 340,
       "width": 360,
       "height": 60,
-      "text": "04 — Red\n\nPendiente",
+      "text": "04 — Storage\n\nSin notas",
       "color": "1"
     },
     {
@@ -123,7 +123,7 @@
       "y": 420,
       "width": 360,
       "height": 60,
-      "text": "05 — Seguridad\n\nPendiente",
+      "text": "05 — O&M\n\nSin notas",
       "color": "1"
     },
     {
@@ -133,7 +133,7 @@
       "y": 500,
       "width": 360,
       "height": 60,
-      "text": "06 — Bases de datos\n\nPendiente",
+      "text": "06 — DB, Security & Other\n\nSin notas",
       "color": "1"
     },
     {
@@ -353,183 +353,216 @@
       "fromNode": "b434bec73c19c135",
       "toNode": "e7ec52bea58eaeda",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "ff4ff4942aad71c5",
       "fromNode": "b434bec73c19c135",
       "toNode": "d1025c2ef36ec1d1",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "21c9569eca566b8c",
       "fromNode": "b434bec73c19c135",
       "toNode": "fe4c430e84d6b14b",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "df76f274ef1aa4ff",
       "fromNode": "b434bec73c19c135",
       "toNode": "2214a0c32f61395e",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "8d809b423bdb579e",
       "fromNode": "b434bec73c19c135",
       "toNode": "da004d83eb7247a0",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "73684e4c4c6e9436",
       "fromNode": "b434bec73c19c135",
       "toNode": "374ad1cd252c8943",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "2474f8c82acdf2b6",
       "fromNode": "b434bec73c19c135",
       "toNode": "99e16e11723dad5f",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "750369ca6ce54924",
       "fromNode": "b434bec73c19c135",
       "toNode": "ed2547eec016e941",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "eb3bfda100036951",
       "fromNode": "b434bec73c19c135",
       "toNode": "1cd4e568f735c204",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "2c3f1423141176eb",
       "fromNode": "b434bec73c19c135",
       "toNode": "b8174a0a8c160d41",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "11e9905c033ecbd2",
       "fromNode": "b434bec73c19c135",
       "toNode": "41ba6903f8d2a061",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "3069f3336137e8e8",
       "fromNode": "b434bec73c19c135",
       "toNode": "8daa4e9adaf951c6",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "5057ec34e7f48db4",
       "fromNode": "b434bec73c19c135",
       "toNode": "06d24ae82a252174",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "27313350a5688e3f",
       "fromNode": "b434bec73c19c135",
       "toNode": "e861a6ac57663258",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "28bcfdf3284c9c23",
       "fromNode": "b434bec73c19c135",
       "toNode": "03487ec0dc656839",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "692acd4a121c4a63",
       "fromNode": "b434bec73c19c135",
       "toNode": "f3e1205c7cc49462",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "190d4fc97ced3ba6",
       "fromNode": "b434bec73c19c135",
       "toNode": "0c99e5e549a1d03d",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "c9bcae6fb243ce26",
       "fromNode": "b434bec73c19c135",
       "toNode": "ee14e49729a86f32",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "15c63c7719d6188c",
       "fromNode": "b434bec73c19c135",
       "toNode": "bfeae4a638adb65d",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "a1eae84b4c7089df",
       "fromNode": "b434bec73c19c135",
       "toNode": "5f9880e294632938",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "094df8bf5264c689",
       "fromNode": "b434bec73c19c135",
       "toNode": "c7faa846cd77f5cf",
       "toEnd": "arrow",
-      "fromSide": "bottom"
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "adc6f088d8ea5630",
       "fromNode": "e73a4bc211867ecf",
       "toNode": "fcd1b9e80a6217f7",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "2c4c6c42ec80c254",
       "fromNode": "e73a4bc211867ecf",
       "toNode": "6a75240d2c51ed3f",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "261c65468294f101",
       "fromNode": "e73a4bc211867ecf",
       "toNode": "b434bec73c19c135",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "fromSide": "right",
+      "toSide": "left"
     },
     {
       "id": "36d3de73635d7a6e",
       "fromNode": "e73a4bc211867ecf",
       "toNode": "bcf2215ede47d976",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "fromSide": "right",
+      "toSide": "left"
     },
     {
       "id": "d5d229f49f156dae",
       "fromNode": "fcd1b9e80a6217f7",
       "toNode": "6a75240d2c51ed3f",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "fromSide": "right",
+      "toSide": "left"
     },
     {
       "id": "33d2fc0f0edc1343",
       "fromNode": "6a75240d2c51ed3f",
       "toNode": "b129cccecd636a93",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top"
     }
   ]
 }
