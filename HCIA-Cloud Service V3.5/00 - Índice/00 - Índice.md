@@ -35,6 +35,7 @@ Solo se enlazan módulos con notas. La estructura oficial completa está en [[00
 | 02.2 | [[02.2 - Image Management Service (IMS)]] | Ciclo de vida de imágenes, tipos y escenarios: migración y despliegue | en-curso |
 | 02.3 | [[02.3 - Auto Scaling (AS)]] | Escalado automático: AS group, configuraciones, políticas y escenario web | en-curso |
 | 02.4 | [[02.4 - Bare Metal Server (BMS)]] | Servidor físico dedicado y comparación BMS / ECS / servidor tradicional | en-curso |
+| 02.5 | [[02.5 - Cloud Container Engine (CCE)]] | Contenedores, Docker, Kubernetes y auto scaling de CCE | en-curso |
 
 > Las secciones sin nota no se crean de antemano. Aparecen en el temario como referencia y se convierten en nota solo cuando hay una duda.
 

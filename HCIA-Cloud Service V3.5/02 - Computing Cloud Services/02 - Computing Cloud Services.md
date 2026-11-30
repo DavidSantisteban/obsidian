@@ -47,7 +47,7 @@ Volver a [[00 - Índice]].
 
 ### Contenedores y serverless
 
-- **[[CCE - Cloud Container Engine|CCE]] — Cloud Container Engine**
+- **[[02.5 - Cloud Container Engine (CCE)|CCE]] — Cloud Container Engine**
   **Kubernetes gestionado**. Orquesta **contenedores**: empaqueta tu app y la ejecuta de forma aislada y escalable.
 
 - **FunctionGraph**

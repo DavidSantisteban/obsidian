@@ -26,7 +26,7 @@ Formato de nombre: `SIGLA - Nombre completo.md`. Plantilla: [[Plantilla - Concep
 | **AZ** | [[AZ - Availability Zone]] | Datacenter aislado dentro de una región | pendiente |
 | **BMS** | [[02.4 - Bare Metal Server (BMS)]] | Servidor físico dedicado | en-curso |
 | **CBR** | [[CBR - Cloud Backup and Recovery]] | Backup unificado (EVS, ECS, snapshots) | pendiente |
-| **CCE** | [[CCE - Cloud Container Engine]] | Kubernetes gestionado | pendiente |
+| **CCE** | [[02.5 - Cloud Container Engine (CCE)]] | Kubernetes gestionado | en-curso |
 | **CES** | [[CES - Cloud Eye Service]] | Monitorización (Cloud Eye) | pendiente |
 | **CPH** | [[CPH - Cloud Phone]] | Móvil Android en la nube | pendiente |
 | **CTS** | [[CTS - Cloud Trace Service]] | Auditoría de operaciones | pendiente |
