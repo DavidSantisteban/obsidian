@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.2 - Image Management Service (IMS).md",
+                "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/EIP - Elastic IP Address.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02.2 - Image Management Service (IMS)"
+              "title": "EIP - Elastic IP Address"
             }
           }
         ]
@@ -232,8 +232,17 @@
       "terminal:Open terminal": false
     }
   },
-  "active": "5af75446a3b4b97d",
+  "active": "4f791263ea23c643",
   "lastOpenFiles": [
+    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.3 - Auto Scaling (AS).md",
+    "HCIA-Cloud Service V3.5/Capturas/02-15 - AS web applications.png",
+    "HCIA-Cloud Service V3.5/Capturas/02-14 - AS group parameters.png",
+    "HCIA-Cloud Service V3.5/Capturas/02-13 - AS creation process.png",
+    "HCIA-Cloud Service V3.5/Capturas/02-12 - AS architecture.png",
+    "HCIA-Cloud Service V3.5/Capturas/02-11 - What is AS.png",
+    "HCIA-Cloud Service V3.5/Conceptos y siglas/EIP - Elastic IP Address.md",
+    "Pasted image 20261130095900.png",
+    "HCIA-Cloud Service V3.5/Conceptos y siglas/ELB - Elastic Load Balance.md",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.2 - Image Management Service (IMS).md",
     "HCIA-Cloud Service V3.5/Capturas/02-10 - IMS software environment.png",
     "HCIA-Cloud Service V3.5/Capturas/02-09 - IMS migrating servers.png",
@@ -260,19 +269,10 @@
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CES - Cloud Eye Service.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CTS - Cloud Trace Service.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/IAM - Identity and Access Management.md",
-    "HCIA-Cloud Service V3.5/Conceptos y siglas/ELB - Elastic Load Balance.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/VBS - Volume Backup Service.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CBR - Cloud Backup and Recovery.md",
-    "HCIA-Cloud Service V3.5/Conceptos y siglas/02.2 - Image Management Service (IMS).md",
-    "HCIA-Cloud Service V3.5/Conceptos y siglas/AZ - Availability Zone.md",
     "HCIA-Cloud Service V3.5/Plantillas",
     "HCIA-Cloud Service V3.5/Capturas/02-07 - Configuring network for ECS.png",
-    "HCIA-Cloud Service V3.5/Capturas/02-06 - ECS specifications naming.png",
-    "HCIA-Cloud Service V3.5/Capturas/02-05 - ECS architecture.png",
-    "HCIA-Cloud Service V3.5/Capturas/02-04 - ECS related services.png",
-    "HCIA-Cloud Service V3.5/Capturas/02-03 - ECS advantages.png",
-    "HCIA-Cloud Service V3.5/Capturas/02-02 - What is ECS.png",
-    "HCIA-Cloud Service V3.5/Capturas/02-01 - Computing cloud service.png",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas",
     "HCIA-Cloud Service V3.5/Conceptos y siglas",
     "HCIA-Cloud Service V3.5/01 - Cloud Computing Basics",

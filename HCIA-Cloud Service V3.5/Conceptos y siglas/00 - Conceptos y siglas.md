@@ -22,6 +22,7 @@ Formato de nombre: `SIGLA - Nombre completo.md`. Plantilla: [[Plantilla - Concep
 
 | Sigla | Nota | Qué es | Estado |
 |---|---|---|---|
+| **AS** | [[02.3 - Auto Scaling (AS)]] | Escalado automático de ECS | en-curso |
 | **AZ** | [[AZ - Availability Zone]] | Datacenter aislado dentro de una región | pendiente |
 | **BMS** | [[BMS - Bare Metal Server]] | Servidor físico dedicado | pendiente |
 | **CBR** | [[CBR - Cloud Backup and Recovery]] | Backup unificado (EVS, ECS, snapshots) | pendiente |

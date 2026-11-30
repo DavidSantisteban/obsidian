@@ -33,6 +33,7 @@ Solo se enlazan módulos con notas. La estructura oficial completa está en [[00
 | 02 | [[02 - Computing Cloud Services]] | Recursos de cómputo: ECS, BMS, DeH, CPH, AS, IMS, CCE, FunctionGraph | en-curso |
 | 02.1 | [[02.1 - Elastic Cloud Server (ECS)]] | Qué es un ECS, piezas, ventajas, especificaciones y red | en-curso |
 | 02.2 | [[02.2 - Image Management Service (IMS)]] | Ciclo de vida de imágenes, tipos y escenarios: migración y despliegue | en-curso |
+| 02.3 | [[02.3 - Auto Scaling (AS)]] | Escalado automático: AS group, configuraciones, políticas y escenario web | en-curso |
 
 > Las secciones sin nota no se crean de antemano. Aparecen en el temario como referencia y se convierten en nota solo cuando hay una duda.
 

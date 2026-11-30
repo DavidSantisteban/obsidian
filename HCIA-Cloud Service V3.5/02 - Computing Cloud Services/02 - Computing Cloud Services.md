@@ -39,7 +39,7 @@ Volver a [[00 - Índice]].
 
 ### Gestión y escalado
 
-- **AS — Auto Scaling**
+- **[[02.3 - Auto Scaling (AS)|AS]] — Auto Scaling**
   **Escalado automático**: añade o quita instancias (ECS) según la demanda, siguiendo políticas (ej. si CPU > 70 % → añade una máquina).
 
 - **[[02.2 - Image Management Service (IMS)|IMS]] — Image Management Service**

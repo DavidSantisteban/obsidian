@@ -81,9 +81,9 @@
       "type": "file",
       "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02 - Computing Cloud Services.md",
       "x": 490,
-      "y": 250,
+      "y": 240,
       "width": 500,
-      "height": 70,
+      "height": 55,
       "color": "5"
     },
     {
@@ -91,9 +91,9 @@
       "type": "file",
       "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
       "x": 490,
-      "y": 340,
+      "y": 310,
       "width": 500,
-      "height": 90,
+      "height": 65,
       "color": "5"
     },
     {
@@ -351,9 +351,19 @@
       "type": "file",
       "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.2 - Image Management Service (IMS).md",
       "x": 490,
-      "y": 450,
+      "y": 385,
       "width": 500,
-      "height": 90,
+      "height": 65,
+      "color": "5"
+    },
+    {
+      "id": "dc5c5dee0ddf85fc",
+      "type": "file",
+      "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.3 - Auto Scaling (AS).md",
+      "x": 490,
+      "y": 460,
+      "width": 500,
+      "height": 65,
       "color": "5"
     }
   ],
@@ -578,6 +588,12 @@
       "id": "e0e9a8ef579dd463",
       "fromNode": "b129cccecd636a93",
       "toNode": "0ac2bcefa8daf9c6",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "0ab565ba93e6b820",
+      "fromNode": "0ac2bcefa8daf9c6",
+      "toNode": "dc5c5dee0ddf85fc",
       "toEnd": "arrow"
     }
   ]
