@@ -32,6 +32,7 @@ Solo se enlazan módulos con notas. La estructura oficial completa está en [[00
 | 01 | [[01 - Cloud Computing Basics]] | Computación distribuida, MapReduce, IaaS/PaaS/SaaS y capas | en-curso |
 | 02 | [[02 - Computing Cloud Services]] | Recursos de cómputo: ECS, BMS, DeH, CPH, AS, IMS, CCE, FunctionGraph | en-curso |
 | 02.1 | [[02.1 - Elastic Cloud Server (ECS)]] | Qué es un ECS, piezas, ventajas, especificaciones y red | en-curso |
+| 02.2 | [[02.2 - Image Management Service (IMS)]] | Ciclo de vida de imágenes, tipos y escenarios: migración y despliegue | en-curso |
 
 > Las secciones sin nota no se crean de antemano. Aparecen en el temario como referencia y se convierten en nota solo cuando hay una duda.
 

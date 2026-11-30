@@ -3,5 +3,6 @@
   "userIgnoreFilters": [
     "copilot/",
     ".copilot/"
-  ]
+  ],
+  "alwaysUpdateLinks": true
 }

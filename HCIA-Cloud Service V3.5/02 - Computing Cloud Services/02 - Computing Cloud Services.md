@@ -42,7 +42,7 @@ Volver a [[00 - Índice]].
 - **AS — Auto Scaling**
   **Escalado automático**: añade o quita instancias (ECS) según la demanda, siguiendo políticas (ej. si CPU > 70 % → añade una máquina).
 
-- **[[IMS - Image Management Service|IMS]] — Image Management Service**
+- **[[02.2 - Image Management Service (IMS)|IMS]] — Image Management Service**
   **Imágenes**: plantillas de servidor (SO + software ya configurado) para crear ECS rápidamente y de forma idéntica. También se usan para backup/migración.
 
 ### Contenedores y serverless

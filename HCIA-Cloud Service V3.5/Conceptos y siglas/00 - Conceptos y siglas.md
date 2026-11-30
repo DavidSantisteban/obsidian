@@ -34,7 +34,7 @@ Formato de nombre: `SIGLA - Nombre completo.md`. Plantilla: [[Plantilla - Concep
 | **ELB** | [[ELB - Elastic Load Balance]] | Balanceador de carga | pendiente |
 | **EVS** | [[EVS - Elastic Volume Service]] | Discos de bloque del ECS | pendiente |
 | **IAM** | [[IAM - Identity and Access Management]] | Usuarios y permisos | pendiente |
-| **IMS** | [[IMS - Image Management Service]] | Imágenes de servidor | pendiente |
+| **IMS** | [[02.2 - Image Management Service (IMS)]] | Imágenes de servidor | en-curso |
 | **NAT** | [[NAT - NAT Gateway]] | Salida a Internet 1:N | pendiente |
 | **NIC** | [[NIC - Network Interface]] | Tarjeta de red virtual | en-curso |
 | **OBS** | [[OBS - Object Storage Service]] | Almacenamiento de objetos | pendiente |
