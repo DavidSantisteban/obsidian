@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.4 - Bare Metal Server (BMS).md",
+                "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.5 - Cloud Container Engine (CCE).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "02.4 - Bare Metal Server (BMS)"
+              "title": "02.5 - Cloud Container Engine (CCE)"
             }
           }
         ]
@@ -235,6 +235,7 @@
   "active": "4f791263ea23c643",
   "lastOpenFiles": [
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.5 - Cloud Container Engine (CCE).md",
+    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas/ECS - Arquitectura.excalidraw.md",
     "HCIA-Cloud Service V3.5/Capturas/02-19 - CCE auto scaling.png",
     "HCIA-Cloud Service V3.5/Capturas/02-18 - Docker and Kubernetes.png",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.4 - Bare Metal Server (BMS).md",
@@ -255,7 +256,6 @@
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.2 - Image Management Service (IMS).md",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/00 - Conceptos y siglas.md",
-    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas/ECS - Arquitectura.excalidraw.md",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02 - Computing Cloud Services.md",
     "HCIA-Cloud Service V3.5/01 - Cloud Computing Basics/01 - Cloud Computing Basics.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/02.4 - Bare Metal Server (BMS).md",
