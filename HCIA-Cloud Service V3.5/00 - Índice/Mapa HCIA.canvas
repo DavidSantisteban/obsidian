@@ -149,7 +149,7 @@
     {
       "id": "d1025c2ef36ec1d1",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/VPC - Virtual Private Cloud.md",
+      "file": "HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.1 - Virtual Private Cloud (VPC).md",
       "x": 400,
       "y": 680,
       "width": 300,
@@ -385,6 +385,26 @@
       "width": 500,
       "height": 50,
       "color": "5"
+    },
+    {
+      "id": "e7069b832eed7607",
+      "type": "file",
+      "file": "HCIA-Cloud Service V3.5/03 - Network Cloud Services/03 - Network Cloud Services.md",
+      "x": 490,
+      "y": 568,
+      "width": 500,
+      "height": 50,
+      "color": "4"
+    },
+    {
+      "id": "fda7ff0b935c5882",
+      "type": "file",
+      "file": "HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.1 - Virtual Private Cloud (VPC).md",
+      "x": 490,
+      "y": 626,
+      "width": 500,
+      "height": 50,
+      "color": "4"
     }
   ],
   "edges": [
@@ -630,6 +650,18 @@
       "id": "3608445b42376b58",
       "fromNode": "7c00b59d16d80282",
       "toNode": "f1859517c78d1ada",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "dee9f65663cf0395",
+      "fromNode": "f1859517c78d1ada",
+      "toNode": "e7069b832eed7607",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "f3613c0f0043aa56",
+      "fromNode": "e7069b832eed7607",
+      "toNode": "fda7ff0b935c5882",
       "toEnd": "arrow"
     }
   ]

@@ -37,7 +37,8 @@ Estructura oficial del curso. **No se crea una nota por sección**: solo se enla
 
 ## 03 — Network Cloud Services
 
-- ✅ [[VPC - Virtual Private Cloud]] — Virtual Private Cloud
+- ✅ [[03 - Network Cloud Services]] — visión general
+- ✅ [[03.1 - Virtual Private Cloud (VPC)]] — Virtual Private Cloud
 - ✅ [[EIP - Elastic IP Address]] — Elastic IP
 - ✅ [[ELB - Elastic Load Balance]] — Elastic Load Balance
 - ⬜ Virtual Private Network (VPN)

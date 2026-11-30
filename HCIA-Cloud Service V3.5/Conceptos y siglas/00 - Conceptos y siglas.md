@@ -43,7 +43,7 @@ Formato de nombre: `SIGLA - Nombre completo.md`. Plantilla: [[Plantilla - Concep
 | **Source/Dest. Check** | [[Source-Destination Check]] | Solo procesa tráfico propio | en-curso |
 | **Subnet** | [[Subnet - Subred]] | Bloque CIDR dentro de la VPC | en-curso |
 | **VBS** | [[VBS - Volume Backup Service]] | Backup de volúmenes | pendiente |
-| **VPC** | [[VPC - Virtual Private Cloud]] | Red virtual aislada | en-curso |
+| **VPC** | [[03.1 - Virtual Private Cloud (VPC)]] | Red virtual aislada | en-curso |
 
 ## Servicios con nota de módulo
 
