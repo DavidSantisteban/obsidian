@@ -2,7 +2,7 @@ filters:
   and:
     - file.ext == "md"
     - file.hasTag("HCIA-Cloud")
-    - file.folder != "HCIA-Cloud Service V3.5/Plantillas"
+    - file.folder != "Cursos/HCIA-Cloud Service V3.5/Plantillas"
 properties:
   estado:
     displayName: Estado

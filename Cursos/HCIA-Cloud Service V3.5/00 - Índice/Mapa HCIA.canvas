@@ -3,7 +3,7 @@
     {
       "id": "e73a4bc211867ecf",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/00 - Índice/00 - Índice.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/00 - Índice/00 - Índice.md",
       "x": 40,
       "y": 40,
       "width": 360,
@@ -13,7 +13,7 @@
     {
       "id": "b434bec73c19c135",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/00 - Conceptos y siglas.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/00 - Conceptos y siglas.md",
       "x": 440,
       "y": 40,
       "width": 360,
@@ -23,7 +23,7 @@
     {
       "id": "bcf2215ede47d976",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Dudas y aclaraciones.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Dudas y aclaraciones.md",
       "x": 840,
       "y": 40,
       "width": 360,
@@ -69,7 +69,7 @@
     {
       "id": "fcd1b9e80a6217f7",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/01 - Cloud Computing Basics/01 - Cloud Computing Basics.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/01 - Cloud Computing Basics/01 - Cloud Computing Basics.md",
       "x": 70,
       "y": 260,
       "width": 320,
@@ -79,7 +79,7 @@
     {
       "id": "6a75240d2c51ed3f",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02 - Computing Cloud Services.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02 - Computing Cloud Services.md",
       "x": 490,
       "y": 225,
       "width": 500,
@@ -89,7 +89,7 @@
     {
       "id": "b129cccecd636a93",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
       "x": 490,
       "y": 278,
       "width": 500,
@@ -139,7 +139,7 @@
     {
       "id": "e7ec52bea58eaeda",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/EIP - Elastic IP Address.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/EIP - Elastic IP Address.md",
       "x": 70,
       "y": 680,
       "width": 300,
@@ -149,7 +149,7 @@
     {
       "id": "d1025c2ef36ec1d1",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.1 - Virtual Private Cloud (VPC).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.1 - Virtual Private Cloud (VPC).md",
       "x": 400,
       "y": 680,
       "width": 300,
@@ -159,7 +159,7 @@
     {
       "id": "fe4c430e84d6b14b",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/Subnet - Subred.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/Subnet - Subred.md",
       "x": 730,
       "y": 680,
       "width": 300,
@@ -169,7 +169,7 @@
     {
       "id": "2214a0c32f61395e",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/NIC - Network Interface.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/NIC - Network Interface.md",
       "x": 1060,
       "y": 680,
       "width": 300,
@@ -179,7 +179,7 @@
     {
       "id": "da004d83eb7247a0",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/Security Group - Grupo de seguridad.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/Security Group - Grupo de seguridad.md",
       "x": 70,
       "y": 820,
       "width": 300,
@@ -189,7 +189,7 @@
     {
       "id": "374ad1cd252c8943",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/Source-Destination Check.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/Source-Destination Check.md",
       "x": 400,
       "y": 820,
       "width": 300,
@@ -199,7 +199,7 @@
     {
       "id": "99e16e11723dad5f",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/ELB - Elastic Load Balance.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/ELB - Elastic Load Balance.md",
       "x": 730,
       "y": 820,
       "width": 300,
@@ -209,7 +209,7 @@
     {
       "id": "ed2547eec016e941",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/NAT - NAT Gateway.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/NAT - NAT Gateway.md",
       "x": 1060,
       "y": 820,
       "width": 300,
@@ -219,7 +219,7 @@
     {
       "id": "1cd4e568f735c204",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/EVS - Elastic Volume Service.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/EVS - Elastic Volume Service.md",
       "x": 70,
       "y": 960,
       "width": 300,
@@ -229,7 +229,7 @@
     {
       "id": "b8174a0a8c160d41",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/OBS - Object Storage Service.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/OBS - Object Storage Service.md",
       "x": 400,
       "y": 960,
       "width": 300,
@@ -239,7 +239,7 @@
     {
       "id": "41ba6903f8d2a061",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/VBS - Volume Backup Service.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/VBS - Volume Backup Service.md",
       "x": 730,
       "y": 960,
       "width": 300,
@@ -249,7 +249,7 @@
     {
       "id": "8daa4e9adaf951c6",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/CBR - Cloud Backup and Recovery.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/CBR - Cloud Backup and Recovery.md",
       "x": 1060,
       "y": 960,
       "width": 300,
@@ -259,7 +259,7 @@
     {
       "id": "06d24ae82a252174",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/02.2 - Image Management Service (IMS).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.2 - Image Management Service (IMS).md",
       "x": 70,
       "y": 1100,
       "width": 300,
@@ -269,7 +269,7 @@
     {
       "id": "e861a6ac57663258",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/AZ - Availability Zone.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/AZ - Availability Zone.md",
       "x": 400,
       "y": 1100,
       "width": 300,
@@ -279,7 +279,7 @@
     {
       "id": "03487ec0dc656839",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/CES - Cloud Eye Service.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/CES - Cloud Eye Service.md",
       "x": 730,
       "y": 1100,
       "width": 300,
@@ -289,7 +289,7 @@
     {
       "id": "f3e1205c7cc49462",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/02.4 - Bare Metal Server (BMS).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.4 - Bare Metal Server (BMS).md",
       "x": 1060,
       "y": 1100,
       "width": 300,
@@ -299,7 +299,7 @@
     {
       "id": "0c99e5e549a1d03d",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/DeH - Dedicated Host.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/DeH - Dedicated Host.md",
       "x": 70,
       "y": 1240,
       "width": 300,
@@ -309,7 +309,7 @@
     {
       "id": "ee14e49729a86f32",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/02.5 - Cloud Container Engine (CCE).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.5 - Cloud Container Engine (CCE).md",
       "x": 400,
       "y": 1240,
       "width": 300,
@@ -319,7 +319,7 @@
     {
       "id": "bfeae4a638adb65d",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/CPH - Cloud Phone.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/CPH - Cloud Phone.md",
       "x": 730,
       "y": 1240,
       "width": 300,
@@ -329,7 +329,7 @@
     {
       "id": "5f9880e294632938",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/IAM - Identity and Access Management.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/IAM - Identity and Access Management.md",
       "x": 1060,
       "y": 1240,
       "width": 300,
@@ -339,7 +339,7 @@
     {
       "id": "c7faa846cd77f5cf",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/CTS - Cloud Trace Service.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/CTS - Cloud Trace Service.md",
       "x": 70,
       "y": 1380,
       "width": 300,
@@ -349,7 +349,7 @@
     {
       "id": "0ac2bcefa8daf9c6",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.2 - Image Management Service (IMS).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.2 - Image Management Service (IMS).md",
       "x": 490,
       "y": 336,
       "width": 500,
@@ -359,7 +359,7 @@
     {
       "id": "dc5c5dee0ddf85fc",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.3 - Auto Scaling (AS).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.3 - Auto Scaling (AS).md",
       "x": 490,
       "y": 394,
       "width": 500,
@@ -369,7 +369,7 @@
     {
       "id": "7c00b59d16d80282",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.4 - Bare Metal Server (BMS).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.4 - Bare Metal Server (BMS).md",
       "x": 490,
       "y": 452,
       "width": 500,
@@ -379,7 +379,7 @@
     {
       "id": "f1859517c78d1ada",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.5 - Cloud Container Engine (CCE).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.5 - Cloud Container Engine (CCE).md",
       "x": 490,
       "y": 510,
       "width": 500,
@@ -389,7 +389,7 @@
     {
       "id": "e7069b832eed7607",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/03 - Network Cloud Services/03 - Network Cloud Services.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/03 - Network Cloud Services/03 - Network Cloud Services.md",
       "x": 490,
       "y": 568,
       "width": 500,
@@ -399,7 +399,7 @@
     {
       "id": "fda7ff0b935c5882",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.1 - Virtual Private Cloud (VPC).md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.1 - Virtual Private Cloud (VPC).md",
       "x": 490,
       "y": 626,
       "width": 500,
