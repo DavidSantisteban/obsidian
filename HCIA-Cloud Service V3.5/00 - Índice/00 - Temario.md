@@ -31,7 +31,7 @@ Estructura oficial del curso. **No se crea una nota por sección**: solo se enla
 - ✅ [[02.1 - Elastic Cloud Server (ECS)]] — Elastic Cloud Server
 - ✅ [[02.2 - Image Management Service (IMS)]] — Image Management Service
 - ✅ [[02.3 - Auto Scaling (AS)]] — Auto Scaling
-- ✅ [[BMS - Bare Metal Server]] — Bare Metal Server
+- ✅ [[02.4 - Bare Metal Server (BMS)]] — Bare Metal Server
 - ✅ [[CCE - Cloud Container Engine]] — Cloud Container Engine
 - ✅ Other Compute Services — [[DeH - Dedicated Host]], [[CPH - Cloud Phone]]
 

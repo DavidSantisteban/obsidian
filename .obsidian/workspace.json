@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/EIP - Elastic IP Address.md",
+                "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.3 - Auto Scaling (AS).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "EIP - Elastic IP Address"
+              "title": "02.3 - Auto Scaling (AS)"
             }
           }
         ]
@@ -234,7 +234,13 @@
   },
   "active": "4f791263ea23c643",
   "lastOpenFiles": [
+    "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.4 - Bare Metal Server (BMS).md",
+    "HCIA-Cloud Service V3.5/Capturas/02-17 - BMS vs ECS vs physical server.png",
+    "HCIA-Cloud Service V3.5/Capturas/02-16 - What is BMS.png",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.3 - Auto Scaling (AS).md",
+    "HCIA-Cloud Service V3.5/00 - Índice/HCIA.base",
+    "HCIA-Cloud Service V3.5/00 - Índice/Mapa HCIA.canvas",
+    "HCIA-Cloud Service V3.5/Conceptos y siglas/CES - Cloud Eye Service.md",
     "HCIA-Cloud Service V3.5/Capturas/02-15 - AS web applications.png",
     "HCIA-Cloud Service V3.5/Capturas/02-14 - AS group parameters.png",
     "HCIA-Cloud Service V3.5/Capturas/02-13 - AS creation process.png",
@@ -246,14 +252,12 @@
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.2 - Image Management Service (IMS).md",
     "HCIA-Cloud Service V3.5/Capturas/02-10 - IMS software environment.png",
     "HCIA-Cloud Service V3.5/Capturas/02-09 - IMS migrating servers.png",
-    "HCIA-Cloud Service V3.5/Capturas/02-08 - What is IMS.png",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/00 - Conceptos y siglas.md",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas/ECS - Arquitectura.excalidraw.md",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02 - Computing Cloud Services.md",
     "HCIA-Cloud Service V3.5/01 - Cloud Computing Basics/01 - Cloud Computing Basics.md",
-    "HCIA-Cloud Service V3.5/Conceptos y siglas/BMS - Bare Metal Server.md",
-    "HCIA-Cloud Service V3.5/00 - Índice/Mapa HCIA.canvas",
+    "HCIA-Cloud Service V3.5/Conceptos y siglas/02.4 - Bare Metal Server (BMS).md",
     "HCIA-Cloud Service V3.5/00 - Índice/00 - Índice.md",
     "HCIA-Cloud Service V3.5/00 - Índice/00 - Temario.md",
     "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Concepto.md",
@@ -261,18 +265,14 @@
     "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Duda.md",
     "HCIA-Cloud Service V3.5/Plantillas/Plantilla - Módulo.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/NAT - NAT Gateway.md",
-    "HCIA-Cloud Service V3.5/00 - Índice/HCIA.base",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CPH - Cloud Phone.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CCE - Cloud Container Engine.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/DeH - Dedicated Host.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/OBS - Object Storage Service.md",
-    "HCIA-Cloud Service V3.5/Conceptos y siglas/CES - Cloud Eye Service.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/CTS - Cloud Trace Service.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/IAM - Identity and Access Management.md",
     "HCIA-Cloud Service V3.5/Conceptos y siglas/VBS - Volume Backup Service.md",
-    "HCIA-Cloud Service V3.5/Conceptos y siglas/CBR - Cloud Backup and Recovery.md",
     "HCIA-Cloud Service V3.5/Plantillas",
-    "HCIA-Cloud Service V3.5/Capturas/02-07 - Configuring network for ECS.png",
     "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas",
     "HCIA-Cloud Service V3.5/Conceptos y siglas",
     "HCIA-Cloud Service V3.5/01 - Cloud Computing Basics",

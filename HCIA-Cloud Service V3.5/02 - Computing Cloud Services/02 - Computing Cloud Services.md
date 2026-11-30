@@ -28,7 +28,7 @@ Volver a [[00 - Índice]].
 - **ECS — Elastic Cloud Server**
   Servidor **virtual** (máquina virtual) sobre el que instalas tu sistema operativo. Es el servicio base de cómputo en Huawei Cloud. ⚡ Elástico: puedes cambiar CPU/RAM y escalar. → Nota detallada: [[02.1 - Elastic Cloud Server (ECS)]]
 
-- **[[BMS - Bare Metal Server|BMS]] — Bare Metal Server**
+- **[[02.4 - Bare Metal Server (BMS)|BMS]] — Bare Metal Server**
   Servidor **físico dedicado**, sin hipervisor. Da el **rendimiento máximo y predecible** (sin virtualización). Para cargas muy exigentes: bases de datos grandes, HPC, SAP.
 
 - **[[DeH - Dedicated Host|DeH]] — Dedicated Host**

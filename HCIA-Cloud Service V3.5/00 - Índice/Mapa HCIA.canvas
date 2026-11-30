@@ -81,9 +81,9 @@
       "type": "file",
       "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02 - Computing Cloud Services.md",
       "x": 490,
-      "y": 240,
+      "y": 230,
       "width": 500,
-      "height": 55,
+      "height": 50,
       "color": "5"
     },
     {
@@ -91,9 +91,9 @@
       "type": "file",
       "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.1 - Elastic Cloud Server (ECS).md",
       "x": 490,
-      "y": 310,
+      "y": 290,
       "width": 500,
-      "height": 65,
+      "height": 55,
       "color": "5"
     },
     {
@@ -289,7 +289,7 @@
     {
       "id": "f3e1205c7cc49462",
       "type": "file",
-      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/BMS - Bare Metal Server.md",
+      "file": "HCIA-Cloud Service V3.5/Conceptos y siglas/02.4 - Bare Metal Server (BMS).md",
       "x": 1060,
       "y": 1100,
       "width": 300,
@@ -351,9 +351,9 @@
       "type": "file",
       "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.2 - Image Management Service (IMS).md",
       "x": 490,
-      "y": 385,
+      "y": 355,
       "width": 500,
-      "height": 65,
+      "height": 55,
       "color": "5"
     },
     {
@@ -361,9 +361,19 @@
       "type": "file",
       "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.3 - Auto Scaling (AS).md",
       "x": 490,
-      "y": 460,
+      "y": 420,
       "width": 500,
-      "height": 65,
+      "height": 55,
+      "color": "5"
+    },
+    {
+      "id": "7c00b59d16d80282",
+      "type": "file",
+      "file": "HCIA-Cloud Service V3.5/02 - Computing Cloud Services/02.4 - Bare Metal Server (BMS).md",
+      "x": 490,
+      "y": 485,
+      "width": 500,
+      "height": 55,
       "color": "5"
     }
   ],
@@ -588,12 +598,22 @@
       "id": "e0e9a8ef579dd463",
       "fromNode": "b129cccecd636a93",
       "toNode": "0ac2bcefa8daf9c6",
-      "toEnd": "arrow"
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top"
     },
     {
       "id": "0ab565ba93e6b820",
       "fromNode": "0ac2bcefa8daf9c6",
       "toNode": "dc5c5dee0ddf85fc",
+      "toEnd": "arrow",
+      "fromSide": "bottom",
+      "toSide": "top"
+    },
+    {
+      "id": "99dddfbd166979dc",
+      "fromNode": "dc5c5dee0ddf85fc",
+      "toNode": "7c00b59d16d80282",
       "toEnd": "arrow"
     }
   ]
