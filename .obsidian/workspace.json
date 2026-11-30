@@ -233,10 +233,12 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "8b0c7f9c14e5d1c3",
+  "active": "4f791263ea23c643",
   "lastOpenFiles": [
-    "Cursos/HCIA-Cloud Service V3.5/00 - Índice/00 - Temario.md",
+    "Universidad/Prueba.md",
+    "Universidad",
     "Cursos/HCIA-Cloud Service V3.5/00 - Índice/00 - Índice.md",
+    "Cursos/HCIA-Cloud Service V3.5/00 - Índice/00 - Temario.md",
     "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas/ECS - Arquitectura.excalidraw.md",
     "Cursos/HCIA-Cloud Service V3.5/Plantillas/Plantilla - Módulo.md",
     "Cursos/HCIA-Cloud Service V3.5/Plantillas/Plantilla - Duda.md",
@@ -270,7 +272,6 @@
     "Cursos/HCIA-Cloud Service V3.5/Capturas/02-18 - Docker and Kubernetes.png",
     "Cursos/HCIA-Cloud Service V3.5/Capturas/02-17 - BMS vs ECS vs physical server.png",
     "Cursos/HCIA-Cloud Service V3.5/Capturas/02-16 - What is BMS.png",
-    "Cursos/HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.1 - Virtual Private Cloud (VPC).md",
     "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services/Diagramas",
     "Cursos/HCIA-Cloud Service V3.5/00 - Índice/Mapa HCIA.canvas",
     "Cursos/HCIA-Cloud Service V3.5/00 - Índice/HCIA.base",
@@ -281,7 +282,6 @@
     "Cursos/HCIA-Cloud Service V3.5/02 - Computing Cloud Services",
     "Cursos/HCIA-Cloud Service V3.5/01 - Cloud Computing Basics",
     "Cursos/HCIA-Cloud Service V3.5/00 - Índice",
-    "Cursos/HCIA-Cloud Service V3.5",
     "HCIA-Cloud Service V3.5/00 - Índice/Mapa HCIA.canvas"
   ]
 }
