@@ -24,7 +24,7 @@ En la nube no compras cables ni switches: **defines la red por software**. La VP
 | Servicio | Qué hace | Nota |
 |---|---|---|
 | **VPC** | Red privada aislada donde viven ECS, BMS, CCE y bases de datos. | [[03.1 - Virtual Private Cloud (VPC)]] |
-| **EIP** | IP pública elástica que se enlaza y desenlaza de una instancia. | [[EIP - Elastic IP Address]] |
+| **EIP** | IP pública elástica con tipos Static, Dynamic y Preferred BGP. | [[EIP - Elastic IP Address]] |
 | **ELB** | Reparte el tráfico entre varios servidores. | [[ELB - Elastic Load Balance]] |
 | **NAT** | Salida a Internet para muchas instancias con una sola IP pública. | [[NAT - NAT Gateway]] |
 | **VPN** | Túnel cifrado entre tu red local y la VPC. | *(sin nota)* |

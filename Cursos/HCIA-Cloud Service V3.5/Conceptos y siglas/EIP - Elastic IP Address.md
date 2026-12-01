@@ -16,13 +16,36 @@ aliases:
 
 Volver a [[00 - Conceptos y siglas]].
 
-Aparece en [[02.1 - Elastic Cloud Server (ECS)]].
+Aparece en [[03 - Network Cloud Services]] y [[02.1 - Elastic Cloud Server (ECS)]].
 
 ## Qué es
 
 Una **dirección IP pública estática** que se compra como **recurso independiente** y se puede **vincular / desvincular** de otros recursos (ECS, BMS, ELB, NAT Gateway) cuando quieras.
 
 > 🧠 Analogía: es como un **número de móvil que es tuyo**. Puedes cambiar de teléfono (de servidor) y el número sigue siendo el mismo. Una IP pública "normal" sería un número atado al teléfono: si cambias de móvil, lo pierdes.
+
+![[03-07 - What is EIP.png|640]]
+
+## Tipos de EIP: Static, Dynamic y Preferred BGP
+
+El "BGP" del tipo de EIP no es un protocolo distinto: es **cómo Huawei anuncia y enruta esa IP pública** hacia Internet. Más operadores y mejores rutas = mejor disponibilidad y latencia.
+
+![[03-08 - EIP types.png|640]]
+
+| Tipo | Qué hace | Failover | Disponibilidad |
+|---|---|---|---|
+| **Static BGP** | Rutas configuradas a mano; si cambia la topología o el enlace, hay que reconfigurar. | Manual | 99 % |
+| **Dynamic BGP** | Anuncia la IP por BGP a varios operadores y elige ruta según condiciones reales y políticas. | Automático | 99,95 % |
+| **Preferred BGP** | Rutas premium de baja latencia y alta calidad, con interconexión de varias operadoras; enlace directo China continental–Hong Kong. | Automático | 99,95 % + mejor calidad |
+
+- **99 %** ≈ 87,6 h de caída al año.
+- **99,95 %** ≈ 4,4 h al año.
+
+**Static BGP no significa que BGP sea estático.** BGP siempre es dinámico; el nombre comercial indica que la ruta se fija a mano y no hay conmutación automática entre operadores.
+
+**Preferred BGP** no es otro protocolo: es un **nivel de servicio** con rutas optimizadas. Misma garantía que Dynamic BGP, pero menor latencia y mejor calidad.
+
+→ Detalle del protocolo: [[BGP - Border Gateway Protocol]]
 
 ## Lo importante: "Elastic"
 

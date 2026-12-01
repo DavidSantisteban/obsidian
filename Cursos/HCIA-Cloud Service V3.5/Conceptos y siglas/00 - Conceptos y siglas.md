@@ -24,6 +24,7 @@ Formato de nombre: `SIGLA - Nombre completo.md`. Plantilla: [[Plantilla - Concep
 |---|---|---|---|
 | **AS** | [[02.3 - Auto Scaling (AS)]] | Escalado automático de ECS | en-curso |
 | **AZ** | [[AZ - Availability Zone]] | Datacenter aislado dentro de una región | pendiente |
+| **BGP** | [[BGP - Border Gateway Protocol]] | Enrutamiento entre operadores de Internet | en-curso |
 | **BMS** | [[02.4 - Bare Metal Server (BMS)]] | Servidor físico dedicado | en-curso |
 | **CBR** | [[CBR - Cloud Backup and Recovery]] | Backup unificado (EVS, ECS, snapshots) | pendiente |
 | **CCE** | [[02.5 - Cloud Container Engine (CCE)]] | Kubernetes gestionado | en-curso |

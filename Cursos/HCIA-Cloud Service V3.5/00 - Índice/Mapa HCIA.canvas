@@ -405,6 +405,16 @@
       "width": 500,
       "height": 50,
       "color": "4"
+    },
+    {
+      "id": "339682d94748744f",
+      "type": "file",
+      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/BGP - Border Gateway Protocol.md",
+      "x": 70,
+      "y": 1520,
+      "width": 300,
+      "height": 110,
+      "color": "4"
     }
   ],
   "edges": [
