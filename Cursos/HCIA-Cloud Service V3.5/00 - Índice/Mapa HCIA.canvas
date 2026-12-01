@@ -63,7 +63,7 @@
       "x": 40,
       "y": 620,
       "width": 1360,
-      "height": 920,
+      "height": 1050,
       "label": "Conceptos y siglas"
     },
     {
@@ -139,7 +139,7 @@
     {
       "id": "e7ec52bea58eaeda",
       "type": "file",
-      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/EIP - Elastic IP Address.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.2 - Elastic IP Address (EIP).md",
       "x": 70,
       "y": 680,
       "width": 300,
@@ -199,22 +199,22 @@
     {
       "id": "99e16e11723dad5f",
       "type": "file",
-      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/ELB - Elastic Load Balance.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.3 - Elastic Load Balance (ELB).md",
       "x": 730,
       "y": 820,
       "width": 300,
       "height": 110,
-      "color": "1"
+      "color": "4"
     },
     {
       "id": "ed2547eec016e941",
       "type": "file",
-      "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/NAT - NAT Gateway.md",
+      "file": "Cursos/HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.5 - NAT Gateway (NAT).md",
       "x": 1060,
       "y": 820,
       "width": 300,
       "height": 110,
-      "color": "1"
+      "color": "4"
     },
     {
       "id": "1cd4e568f735c204",
@@ -411,6 +411,16 @@
       "type": "file",
       "file": "Cursos/HCIA-Cloud Service V3.5/Conceptos y siglas/BGP - Border Gateway Protocol.md",
       "x": 70,
+      "y": 1520,
+      "width": 300,
+      "height": 110,
+      "color": "4"
+    },
+    {
+      "id": "9fb2052ab0c9fed1",
+      "type": "file",
+      "file": "Cursos/HCIA-Cloud Service V3.5/03 - Network Cloud Services/03.4 - Virtual Private Network (VPN).md",
+      "x": 400,
       "y": 1520,
       "width": 300,
       "height": 110,
@@ -672,6 +682,30 @@
       "id": "f3613c0f0043aa56",
       "fromNode": "e7069b832eed7607",
       "toNode": "fda7ff0b935c5882",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "d709f226dbe7db51",
+      "fromNode": "fda7ff0b935c5882",
+      "toNode": "e7ec52bea58eaeda",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "fc2e7d9ee74e751a",
+      "fromNode": "e7ec52bea58eaeda",
+      "toNode": "99e16e11723dad5f",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "810b59dab56ebc04",
+      "fromNode": "99e16e11723dad5f",
+      "toNode": "9fb2052ab0c9fed1",
+      "toEnd": "arrow"
+    },
+    {
+      "id": "00a71747a5a2375a",
+      "fromNode": "9fb2052ab0c9fed1",
+      "toNode": "ed2547eec016e941",
       "toEnd": "arrow"
     }
   ]

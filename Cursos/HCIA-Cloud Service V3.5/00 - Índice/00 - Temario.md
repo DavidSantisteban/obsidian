@@ -39,10 +39,10 @@ Estructura oficial del curso. **No se crea una nota por sección**: solo se enla
 
 - ✅ [[03 - Network Cloud Services]] — visión general
 - ✅ [[03.1 - Virtual Private Cloud (VPC)]] — Virtual Private Cloud
-- ✅ [[EIP - Elastic IP Address]] — Elastic IP
-- ✅ [[ELB - Elastic Load Balance]] — Elastic Load Balance
-- ⬜ Virtual Private Network (VPN)
-- ✅ [[NAT - NAT Gateway]] — NAT Gateway
+- ✅ [[03.2 - Elastic IP Address (EIP)]] — Elastic IP
+- ✅ [[03.3 - Elastic Load Balance (ELB)]] — Elastic Load Balance
+- ✅ [[03.4 - Virtual Private Network (VPN)]] — Virtual Private Network
+- ✅ [[03.5 - NAT Gateway (NAT)]] — NAT Gateway
 - ⬜ Other Network Services
 
 ## 04 — Storage Cloud Services

@@ -45,18 +45,18 @@ No elige simplemente “la más corta”. Usa **atributos y políticas**:
 
 ## Por qué aparece en las EIP
 
-Una EIP es una IP pública. Para que sea accesible desde Internet, Huawei la **anuncia por BGP** a sus operadores. El “tipo de BGP” de la EIP describe cómo se hace ese anuncio:
+Una EIP es una IP pública. Su conectividad depende de rutas anunciadas entre redes. Las opciones de EIP del curso describen distintas formas de gestionar las rutas y enlaces:
 
 | Tipo de EIP | Qué hace | Failover | Disponibilidad |
 |---|---|---|---|
-| **Static BGP** | Ruta fijada a mano, normalmente un solo enlace. Si cambia la topología, hay que reconfigurar. | Manual | 99 % |
-| **Dynamic BGP** | Anuncia la IP a varios operadores y conmuta solo si un enlace falla. Elige la mejor ruta según el estado real y las políticas. | Automático | 99,95 % |
-| **Preferred BGP** | Rutas premium de baja latencia y alta calidad, con interconexión de varias operadoras; enlace directo China continental–Hong Kong. | Automático | 99,95 % + mejor calidad |
+| **Static BGP** | Según la diapositiva, las rutas se configuran a mano y se reconfiguran ante cambios. | Manual | 99 % |
+| **Dynamic BGP** | Selecciona rutas según las condiciones y políticas. | Automático | 99,95 % |
+| **Preferred BGP** | Conectividad de baja latencia; la diapositiva menciona China continental–Hong Kong como ejemplo. | Automático | 99,95 % |
 
 - **99 %** ≈ 87,6 horas de caída al año.
 - **99,95 %** ≈ 4,4 horas al año.
 
-**Ojo con el nombre:** “Static BGP” no significa que el protocolo BGP sea estático. BGP siempre es dinámico; lo que se fija a mano es la ruta. “Preferred BGP” tampoco es otro protocolo: es un **nivel de servicio** con mejores rutas.
+Son cifras de la diapositiva, no una garantía vigente para todas las regiones. “Static BGP” es el nombre de una opción: BGP es un protocolo de enrutamiento dinámico. “Preferred BGP” es una opción de servicio, no otro protocolo.
 
 ## BGP vs protocolos interiores
 
@@ -69,7 +69,7 @@ Una EIP es una IP pública. Para que sea accesible desde Internet, Huawei la **a
 
 ## En el curso
 
-Aparece en [[EIP - Elastic IP Address]], al explicar los tipos **Static BGP**, **Dynamic BGP** y **Preferred BGP**.
+Aparece en [[03.2 - Elastic IP Address (EIP)]], al explicar los tipos **Static BGP**, **Dynamic BGP** y **Preferred BGP**.
 
 ## Ideas para el examen
 
@@ -77,4 +77,4 @@ Aparece en [[EIP - Elastic IP Address]], al explicar los tipos **Static BGP**, *
 - **AS_PATH** evita bucles y suele decidir la ruta más corta.
 - **Dynamic BGP** conmuta solo; **Static BGP** exige intervención manual.
 - **Preferred BGP** mejora latencia y calidad, no la disponibilidad base.
-- EIP con BGP = IP pública anunciada a uno o varios operadores.
+- EIP con BGP = conectividad pública apoyada en rutas intercambiadas entre redes.

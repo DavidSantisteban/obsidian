@@ -38,6 +38,10 @@ Solo se enlazan módulos con notas. La estructura oficial completa está en [[00
 | 02.5 | [[02.5 - Cloud Container Engine (CCE)]] | Contenedores, Docker, Kubernetes y auto scaling de CCE | en-curso |
 | 03 | [[03 - Network Cloud Services]] | Servicios de red: VPC, EIP, ELB y NAT | en-curso |
 | 03.1 | [[03.1 - Virtual Private Cloud (VPC)]] | Qué es una VPC, componentes, route tables y escenario web | en-curso |
+| 03.2 | [[03.2 - Elastic IP Address (EIP)]] | IP pública elástica, tipos de BGP y comparación con NAT | en-curso |
+| 03.3 | [[03.3 - Elastic Load Balance (ELB)]] | Arquitectura ELB, público/privado, listeners L4/L7, health check y algoritmos | en-curso |
+| 03.4 | [[03.4 - Virtual Private Network (VPN)]] | Túnel cifrado on-premises ↔ VPC, VPN gateway, customer gateway y nube híbrida | en-curso |
+| 03.5 | [[03.5 - NAT Gateway (NAT)]] | Public/Private NAT, SNAT vs DNAT, arquitectura 20 Gbit/s y escenarios | en-curso |
 
 > Las secciones sin nota no se crean de antemano. Aparecen en el temario como referencia y se convierten en nota solo cuando hay una duda.
 
